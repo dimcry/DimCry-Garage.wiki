@@ -7,4 +7,5 @@
 
 `Test-ExportReportToHTMLUsingDummyData`
 
+
 * In order to contribute to the existing functions, please submit an Issue.
